@@ -1,0 +1,22 @@
+# Large raw Kaggle-style dataset (keep local only)
+data/nsw-australia-property-data/
+
+# Other ad-hoc local data not needed for the hosted demo
+data/*
+!data/vendor_simulated_projects.csv
+!data/vendor_simulated_projects_*.csv
+
+# Local huge pipeline runs; committed set is the compact Cloud bundle
+artifacts/*
+!artifacts/vendor_kpis.csv
+!artifacts/metrics.json
+!artifacts/models/
+!artifacts/models/**
+
+__pycache__/
+*.pyc
+.DS_Store
+
+# Local Streamlit / editor noise
+.streamlit/
+venv/

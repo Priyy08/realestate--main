@@ -1,0 +1,19 @@
+{
+  "rows_total": 11845,
+  "rows_train": 9491,
+  "rows_test": 2354,
+  "split_cutoff": "2024-01-04",
+  "cost_model": {
+    "MAE": 51196.18745975219,
+    "R2": 0.9932330444883545,
+    "MAPE_percent": 5.283791073848911
+  },
+  "timeline_model": {
+    "MAE_days": 4.319203452324843,
+    "R2": 0.4667682462155467
+  },
+  "vendor_model": {
+    "top1_accuracy": 0.1304163126593033,
+    "top3_accuracy": 0.3827527612574342
+  }
+}
